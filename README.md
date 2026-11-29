@@ -56,7 +56,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="646" height="312" alt="image" src="https://github.com/user-attachments/assets/f334f3b0-707f-4b84-ae21-12952e6e0121" />
+<img width="961" height="526" alt="image" src="https://github.com/user-attachments/assets/9a790e22-3ee1-43fb-91ce-0de14a129f6e" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -98,7 +100,9 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ## MODEL GRAPH
 
+
 ### A. Open circuit characteristics (If vs Eg)
+<img width="380" height="437" alt="image" src="https://github.com/user-attachments/assets/c25d4cb1-f6fb-4c70-a9af-6c857840d596" />
 
 <img width="432" height="177" alt="703483373-363175af-4fb1-4d42-b90a-f3db7ceac14e(3)" src="https://github.com/user-attachments/assets/bb008ed5-53f4-4235-ad90-eb3a246341d5" />
 
@@ -106,6 +110,8 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
+<img width="407" height="397" alt="image" src="https://github.com/user-attachments/assets/6d3687b1-06cc-4191-b4f5-6a54924a2693" />
+
 
 <img width="1600" height="528" alt="706885956-724482a3-57a8-41df-9d3c-54d29d0af061" src="https://github.com/user-attachments/assets/c5a14295-2893-40ed-9524-339d38bbae17" />
 
